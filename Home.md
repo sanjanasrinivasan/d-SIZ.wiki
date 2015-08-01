@@ -12,6 +12,5 @@ Research work on the layout has been started.
 We have figured  out how to access external storage!
 Encountered a roadblock: Realized that some of the classes that we were planning on using cannot be used on the android development kit.
 Work on the logo has started.
-
 Vidarth came and lifted our spirits. We have a way better idea of how to go about what we need to do. The team has just got a sudden burst of enthusiasm.
 We are starting work on the layout.
